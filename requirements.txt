@@ -1,0 +1,5 @@
+google-genai>=1.0.0
+silero-vad>=5.1
+onnxruntime>=1.17.0
+pyaudio>=0.2.14
+numpy>=1.24.0
